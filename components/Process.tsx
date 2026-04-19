@@ -3,15 +3,12 @@ export default function Process() {
     <section className="max-w-7xl mx-auto px-6 py-24">
 
       <div className="text-center mb-14">
-        <p className="text-[#234A84] font-semibold mb-3">
-          Cómo trabajamos
-        </p>
 
         <h2 className="text-4xl font-bold mb-4">
           Un proceso simple y efectivo
         </h2>
 
-        <p className="text-slate-600">
+        <p className="text-slate-600 text-white">
           Te acompañamos desde la estrategia hasta la implementación.
         </p>
       </div>
@@ -24,11 +21,11 @@ export default function Process() {
             01
           </span>
 
-          <h3 className="text-xl font-semibold mt-6 mb-3">
+          <h3 className="text-xl text-[#234A84] font-semibold mt-6 mb-3">
             Diagnóstico
           </h3>
 
-          <p className="text-slate-600">
+          <p className="text-slate-600 text-gray-700">
             Analizamos necesidades y oportunidades.
           </p>
         </div>
@@ -39,7 +36,7 @@ export default function Process() {
             02
           </span>
 
-          <h3 className="text-xl font-semibold mt-6 mb-3">
+          <h3 className="text-xl text-[#234A84] font-semibold mt-6 mb-3">
             Estrategia
           </h3>
 
@@ -54,7 +51,7 @@ export default function Process() {
             03
           </span>
 
-          <h3 className="text-xl font-semibold mt-6 mb-3">
+          <h3 className="text-xl text-[#234A84] font-semibold mt-6 mb-3">
             Desarrollo
           </h3>
 
@@ -69,7 +66,7 @@ export default function Process() {
             04
           </span>
 
-          <h3 className="text-xl font-semibold mt-6 mb-3">
+          <h3 className="text-xl text-[#234A84] font-semibold mt-6 mb-3">
             Implementación
           </h3>
 

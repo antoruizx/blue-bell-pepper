@@ -1,41 +1,20 @@
 export default function Navbar() {
   return (
-    <header className="w-full border-b border-slate-200 bg-white">
-      <nav className="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
+    <header className="w-full bg-white flex justify-center">
+      <nav className="w-full max-w-6xl mx-auto flex items-center justify-between py-4 px-6">
+        
+        <img
+          src="/bbp-logo.png"
+          alt="BBP"
+          className="h-16 w-auto object-contain"
+        />
 
-        <div className="text-xl font-bold text-[#234A84]">
-          Blue Bell Pepper
+        <div className="flex gap-8 text-black font-medium">
+          <a href="#">Servicios</a>
+          <a href="#">Portfolio</a>
+          <a href="#">Cómo trabajamos</a>
+          <a href="#">Contacto</a>
         </div>
-
-        <ul className="hidden md:flex gap-8 font-medium">
-          <li>
-            <a href="#servicios">Servicios</a>
-          </li>
-
-          <li>
-            <a href="#portfolio">Portfolio</a>
-          </li>
-
-          <li>
-            <a href="#contacto">Contacto</a>
-          </li>
-        </ul>
-
-        <a
-          href="#contacto"
-          className="
-          bg-[#234A84]
-          text-white
-          px-5
-          py-3
-          rounded-xl
-          font-semibold
-          hover:scale-105
-          transition
-          "
-        >
-          Agendar Consulta
-        </a>
 
       </nav>
     </header>

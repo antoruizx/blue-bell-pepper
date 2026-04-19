@@ -3,15 +3,11 @@ export default function Hero() {
     <section className="max-w-7xl mx-auto px-6 py-24 grid lg:grid-cols-2 items-center gap-16">
 
       <div>
-        <p className="text-[#234A84] font-semibold mb-4">
-          Soluciones tecnológicas para crecer
-        </p>
-
         <h1 className="text-5xl font-bold leading-tight mb-6">
-          Creamos soluciones digitales para automatizar, vender y escalar tu negocio.
+          Creamos soluciones digitales para automatizar, vender y escalar tu negocio
         </h1>
 
-        <p className="text-lg text-slate-600 mb-8">
+        <p className="text-lg text-slate-600 mb-8 text-white ">
           Desarrollo web, software a medida y automatizaciones para empresas que quieren crecer.
         </p>
 
@@ -40,9 +36,13 @@ export default function Hero() {
       </div>
 
 
-      <div className="bg-slate-200 rounded-3xl h-[500px] flex items-center justify-center">
-        Mockup Laptop
-      </div>
+    <div className="h-[500px] flex items-center justify-center">
+      <img
+        src="/laptop-mockup.jpg"
+        alt="BBP Mockup"
+        className="w-full max-w-xl scale-110 object-contain rounded-3xl shadow-2xl"
+      />
+    </div>
 
     </section>
   );
